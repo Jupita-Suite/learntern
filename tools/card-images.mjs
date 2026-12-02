@@ -96,6 +96,7 @@ export const cards = {
   "credit-risk-skills-to-stay-relevant-in-2027": "career",
   "ai-decisions-vs-human-judgment-in-credit-risk": "fiveC",
   "underwriting-traps-the-loan-that-looked-perfect": "warning",
+  "credicorp-consumer-credit-summit-borrowers-lenders-analysts": "bureau",
 };
 
 // Zoom per motif so each fills the card (wide motifs stay at 1).
